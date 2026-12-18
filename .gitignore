@@ -1,0 +1,8 @@
+# Banco de teste gerado pelo laboratorio
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
